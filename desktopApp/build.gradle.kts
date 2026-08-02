@@ -163,7 +163,7 @@ compose.desktop {
             }
             targetFormats(*listTarget.toTypedArray())
             modules("jdk.unsupported")
-            packageName = "SimpMusic"
+            packageName = "LangMusic"
             macOS {
                 val formatedDate =
                     Instant.now().let {
