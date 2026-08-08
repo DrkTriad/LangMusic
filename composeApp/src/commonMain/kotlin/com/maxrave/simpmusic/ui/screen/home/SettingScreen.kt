@@ -2256,11 +2256,6 @@ fun SettingScreen(
                     },
                 )
                 SettingItem(
-                    title = stringResource(Res.string.auto_check_for_update),
-                    subtitle = stringResource(Res.string.auto_check_for_update_description),
-                    switch = (autoCheckUpdate to { viewModel.setAutoCheckUpdate(it) }),
-                )
-                SettingItem(
                     title = stringResource(Res.string.update_channel),
                     subtitle =
                         if (updateChannel == DataStoreManager.FDROID) {
